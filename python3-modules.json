@@ -49,8 +49,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/7f/3b/558bc6def007152f0128ff0c8a6825708ac22bafdb295dc85cbec1f6ec22/pyspellchecker-0.9.1-py3-none-any.whl",
-                    "sha256": "c79b144b4bad20024bf489ad3ffd96b76f3f53439e9fa59ac607896352852f3d",
+                    "url": "https://files.pythonhosted.org/packages/a1/a0/3971133a718f67b731a4d688129819252d6d5548a9f80ef21ae0caf693ee/pyspellchecker-0.9.3-py3-none-any.whl",
+                    "sha256": "a05285bfad161e508a3814540253ff7e7249f9b3c3145c4ca2702567370b42fb",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "pyspellchecker",
